@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Viajando por Castilla</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+        <link rel="shortcut icon" type="image/png" href="jeje.jpg"><
+    </head>
+    <body>
+        <div class="titulo">
+         <h1>Viajando por Castilla</h1>
+        </div>
+        <div class="introduccion">
+            <p>Esta página sirve para buscar los principales monumentos de Castilla y León</p>
+            <p>Introduce una ubicación y descubre información sobre sus monumentos.</p>
+        </div>
+            <input type="text" id="address" placeholder="Introduce una dirección">
+            <button onclick="searchLocation()">Buscar</button>
+
+        <div id="map"></div>
+        <div id="info"></div> <!-- Aquí aparecerá la descripción del monumento -->
+
+        <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+        <script src="script.js"></script>
+
+        <p>Aquí la lista de los lugares que puedes buscar:
+            <div class="lista">
+            <ul>
+                <li>Catedral de Burgos</li>
+                <li>Acueducto de Segovia</li>
+                <li>La Muralla de Ávila</li>
+                <li>Las Médulas</li>
+                <li>Catedral de Palencia</li>
+                <li>Plaza Mayor de Salamanca</li>
+                <li>Monasterio de San Juan de Duero</li>
+                <li>Peñafiel (Castillo)</li>
+                <li>Lago de Sanabria</li>
+            </ul>
+        </div>
+        </p>
+    </body>
+</html>
